@@ -1,0 +1,27 @@
+<script lang="ts" setup>
+
+</script>
+
+<template>
+    <div class="min-h-screen flex items-center justify-center bg-primary">
+        <div class="w-full max-w-md p-5 space-y-3 text-center">
+            <h1 class="font-semibold text-xl">Welcome Back!</h1>
+            <img src="/public/images/login_image.png" alt="Login Image" class="mx-auto mb-4 mt-5 w-56 h-56">
+            <div class="w-full max-w-md">
+                <form action="#" class="space-y-6"> 
+                    <!-- Username / Email -->
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" class="w-96 px-4 py-2 bg-white rounded-lg" required>
+                    <!-- Password -->
+                    <input type="password" id="password" name="password" placeholder="Confirm password" class="w-96 px-4 py-2 mb-4 bg-white rounded-lg" required>
+                    <!-- Forgot Password Button -->
+                    <button type="submit" class="px-16 py-1.5 text-secondary font-medium mb-3">Forgot password?</button>
+                    <!-- Submit Button -->
+                    <button type="submit" class="bg-secondary px-16 py-1.5 text-white">Login</button>
+                </form>
+                <p class="text-sm mt-8">Don't have an account? 
+                    <button type="button" class="text-secondary font-bold">Sign Up</button>
+                </p>
+            </div>
+        </div>
+    </div>
+</template>

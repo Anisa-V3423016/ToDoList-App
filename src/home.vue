@@ -2,12 +2,11 @@
 
 <template>
   <div class="min-h-screen bg-primary">
-    <navbar />
     <div class="max-w-3xl mx-auto font-poppins p-11">
       <div class="flex justify-center">
         <img
-          src="/public/images/home_picture.png"
-          alt="Home Images"
+          src="/public/images/home_image.png"
+          alt="Home Image"
           class="w-full max-w-md"
         />
       </div>

@@ -9,3 +9,15 @@
 body {
   font-family: 'Poppins', sans-serif;
 }
+
+select:invalid {
+  color: #737883; 
+}
+
+option[value=""] {
+  color: #000000;
+}
+
+.clip-diagonal {
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 50% 100%, 0 90%);
+}

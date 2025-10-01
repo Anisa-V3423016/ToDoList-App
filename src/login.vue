@@ -9,10 +9,10 @@
             <img src="/public/images/login_image.png" alt="Login Image" class="mx-auto mb-4 mt-5 w-56 h-56">
             <div class="w-full max-w-md">
                 <form action="#" class="space-y-6"> 
-                    <!-- Username / Email -->
-                    <input type="email" id="email" name="email" placeholder="Enter your email address" class="w-96 px-4 py-2 bg-white rounded-lg" required>
+                    <!-- Email -->
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" class="w-96 px-4 py-2 bg-white rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary" required>
                     <!-- Password -->
-                    <input type="password" id="password" name="password" placeholder="Confirm password" class="w-96 px-4 py-2 mb-4 bg-white rounded-lg" required>
+                    <input type="password" id="password" name="password" placeholder="Confirm password" class="w-96 px-4 py-2 mb-4 bg-white rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary" required>
                     <!-- Forgot Password Button -->
                     <button type="submit" class="px-16 py-1.5 text-secondary font-medium mb-3">Forgot password?</button>
                     <!-- Submit Button -->

@@ -1,12 +1,14 @@
 <script setup lang="ts">
 //import Home from './home.vue'
-import Login from './components/login.vue'
-//import Register from './components/register.vue'
+//import Login from './login.vue'
+//import Register from './register.vue'
+import AddToDo from './addtodo.vue'
+//import Dashboard from './dashboard.vue'
 </script>
 
 <template>
   <!-- <Login /> -->
-  <Login />
+  <AddToDo />
 </template>
 
 <style scoped>

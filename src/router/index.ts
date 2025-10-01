@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Home from '../home.vue'
-import Login from '../components/login.vue'
+import Login from '../login.vue'
 
 const routes = [
   { path: '/', name: 'Home', component: Home },
@@ -12,4 +12,4 @@ const router = createRouter({
   routes
 })
 
-export default router
+export default router 

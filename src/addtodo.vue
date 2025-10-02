@@ -1,9 +1,10 @@
 <script setup lang="ts">
-
+import PreviousButton from './components/previousButton.vue';
 </script>
 
 <template>
   <div class="min-h-screen flex items-center justify-center bg-primary">
+    <PreviousButton class="absolute top-0 left-0 ml-6 mt-5"/>
     <div class="w-full max-w-md p-2 space-y-3 text-center">
       <h1 class="font-semibold text-xl">Welcome Onboard!</h1>
       <img

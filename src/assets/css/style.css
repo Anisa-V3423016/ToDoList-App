@@ -21,3 +21,20 @@ option[value=""] {
 .clip-diagonal {
   clip-path: polygon(0 0, 100% 0, 100% 90%, 50% 100%, 0 90%);
 }
+
+.custom-checkbox {
+  appearance: none;      /* nonaktifkan style default */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  width: 16px;           
+  height: 16px;         
+  border: 2px solid black;
+  cursor: pointer;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.custom-checkbox:checked {
+  background-color: #55847a; /* ganti dengan warna secondary kamu */
+}

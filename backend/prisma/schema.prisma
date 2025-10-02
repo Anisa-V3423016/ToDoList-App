@@ -19,6 +19,7 @@ model User {
   email    String  @unique
   password String
   todos    Todo[]
+  createdAt DateTime @default(now())
 }
 
 model Category {
@@ -35,4 +36,6 @@ model Todo {
   categoryId  Int
   user        User     @relation(fields: [userId], references: [id])
   category    Category @relation(fields: [categoryId], references: [id])
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
 }

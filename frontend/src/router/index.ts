@@ -10,12 +10,23 @@ const routes = [
   { path: '/login', name: 'Login', component: Login },
   { path: '/register', name: 'Register', component: Register },
   { path: '/addtodo', name: 'AddToDo', component: AddToDo },
-  { path: '/dashboard', name: 'Dashboard', component: Dashboard }
+  { path: '/dashboard', name: 'Dashboard', component: Dashboard, meta: { requiresAuth: true } }
 ]
 
 const router = createRouter({
   history: createWebHistory(),
-  routes
+  routes,
+})
+
+// Middleware untuk proteksi route
+router.beforeEach((to, _, next) => {
+  const isAuthenticated = localStorage.getItem('isAuthenticated') === 'true'
+
+  if (to.meta.requiresAuth && !isAuthenticated) {
+    next('/login')
+  } else {
+    next()
+  }
 })
 
 export default router 
